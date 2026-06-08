@@ -1,0 +1,29 @@
+run = "npm start"
+entrypoint = "src/server.ts"
+
+[env]
+npm_config_yes = "true"
+
+[nix]
+channel = "stable-24_05"
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow.tasks]]
+name = "install"
+description = "Install dependencies"
+command = "npm install"
+
+[[workflows.workflow.tasks]]
+name = "build"
+description = "Build TypeScript"
+command = "npm run build"
+
+[[workflows.workflow.tasks]]
+name = "start"
+description = "Start the server"
+command = "npm start"
+
+[deployment]
+run = ["npm", "start"]

@@ -1,0 +1,24 @@
+{
+  "name": "mancosa-tutoring-agent",
+  "version": "1.0.0",
+  "description": "Elite tutoring and exam preparation agent for MANCOSA BCom Financial Accounting and Financial Management",
+  "type": "module",
+  "main": "dist/agent.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/server.ts",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.11.5",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^20.19.42",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
